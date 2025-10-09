@@ -1,6 +1,4 @@
-package tugaspbo;
-
-public class Pbot {
+public class Main {
     public static void main(String[] args) {
         // set objek via no-argument constructor
         Mahasiswa mhs1 = new Mahasiswa();
